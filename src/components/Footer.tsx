@@ -1,5 +1,8 @@
 import Container from "./Container";
 import Logo from "./Logo";
+import { Link } from "react-router-dom";
+import { informationItems } from "../data/footerItems";
+import { helpItems } from "../data/footerItems";
 
 export default function Footer() {
     return (
@@ -15,18 +18,22 @@ export default function Footer() {
                 <div>
                     <h3 className="text-sm font-semibold text-neutral-dark/90">Informacje</h3>
                     <ul className="mt-3 space-y-2 text-sm">
-                        <li><a className="hover:text-primary-dark" href="#">O nas</a></li>
-                        <li><a className="hover:text-primary-dark" href="#">Regulamin</a></li>
-                        <li><a className="hover:text-primary-dark" href="#">Polityka prywatności</a></li>
+                        {informationItems.map((item) => (
+                            <li key={item.to}>
+                                <Link className="hover:text-primary-dark" to={item.to}>{item.label}</Link>
+                            </li>
+                        ))}
                     </ul>
                 </div>
 
                 <div>
                     <h3 className="text-sm font-semibold text-neutral-dark/90">Pomoc</h3>
                     <ul className="mt-3 space-y-2 text-sm">
-                        <li><a className="hover:text-primary-dark" href="#">Dostawa i zwroty</a></li>
-                        <li><a className="hover:text-primary-dark" href="#">Najczęstsze pytania</a></li>
-                        <li><a className="hover:text-primary-dark" href="#">Kontakt</a></li>
+                        {helpItems.map((item) => (
+                            <li key={item.to}>
+                                <Link className="hover:text-primary-dark" to={item.to}>{item.label}</Link>
+                            </li>
+                        ))}
                     </ul>
                 </div>
 

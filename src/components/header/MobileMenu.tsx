@@ -1,5 +1,5 @@
 import Container from "../Container";
-import { NavItems } from "./navItems";
+import { NavItems } from "../../data/navItems";
 import SearchBar from "../SearchBar";
 import { Link } from "react-router-dom";
 

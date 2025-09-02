@@ -1,5 +1,5 @@
 import Container from "../Container";
-import { NavItems } from "./navItems";
+import { NavItems } from "../../data/navItems";
 import { Link } from "react-router-dom";
 export default function NavDesktop() {
     return (
