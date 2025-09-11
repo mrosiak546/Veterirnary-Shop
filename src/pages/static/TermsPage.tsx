@@ -3,16 +3,6 @@ export default function TermsPage() {
     return (
         <StaticPage title="Regulamin sklepu" subtitle="Zasady zakupów, płatności, dostaw oraz odpowiedzialności">
             <section className="space-y-6">
-                {/* Hero / nagłówek */}
-                <header className="rounded-2xl border border-neutral/20 bg-gradient-to-br from-primary/10 via-white to-neutral-light p-6">
-                    <h1 className="text-2xl font-semibold text-neutral-dark">Regulamin sklepu</h1>
-                    <p className="mt-2 text-sm text-neutral">
-                        Zasady zakupów, płatności, dostaw oraz odpowiedzialności. Poniższy dokument
-                        stanowi integralną część umowy zawieranej między Klientem a Sklepem.
-                    </p>
-                </header>
-
-                {/* Layout z nawigacją boczną */}
                 <div className="grid gap-6 lg:grid-cols-[1fr,280px]">
                     {/* Treść */}
                     <div className="space-y-6">

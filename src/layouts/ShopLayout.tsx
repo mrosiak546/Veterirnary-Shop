@@ -9,7 +9,7 @@ type ShopLayoutProps = {
 
 export default function ShopLayout({ children }: ShopLayoutProps) {
     return (
-        <div className="min-h-dvh bg-neutral-light text-neutral-dark">
+        <div className="min-h-dvh bg-neutral-light text-neutral-dark overflow-x-hidden">
             <Header />
             <main className="pb-16 pt-8">
                 <Container>{children}</Container>
